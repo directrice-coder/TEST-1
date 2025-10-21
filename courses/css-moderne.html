@@ -1,0 +1,118 @@
+---
+title: CSS Moderne et Flexbox
+description: Maîtrisez les techniques modernes de mise en page avec CSS et Flexbox
+category: Développement Web
+level: Intermédiaire
+duration: 2 heures
+---
+
+<div style="font-family: Arial, sans-serif; line-height: 1.6;">
+  <h1 style="color: #2563eb; border-bottom: 3px solid #2563eb; padding-bottom: 10px;">CSS Moderne et Flexbox</h1>
+
+  <p style="font-size: 18px; color: #4b5563;">
+    Dans ce cours, nous allons explorer les techniques modernes de CSS, notamment <strong>Flexbox</strong>,
+    qui révolutionne la façon dont nous créons des mises en page web.
+  </p>
+
+  <h2 style="color: #1e40af; margin-top: 30px;">Qu'est-ce que Flexbox ?</h2>
+
+  <p>
+    Flexbox (Flexible Box Layout) est un modèle de mise en page CSS qui permet de créer des designs
+    flexibles et responsives facilement. Il est particulièrement utile pour :
+  </p>
+
+  <ul style="background-color: #eff6ff; padding: 20px; border-left: 4px solid #3b82f6; margin: 20px 0;">
+    <li style="margin: 10px 0;">Aligner des éléments horizontalement et verticalement</li>
+    <li style="margin: 10px 0;">Créer des layouts responsives sans media queries complexes</li>
+    <li style="margin: 10px 0;">Distribuer l'espace disponible entre les éléments</li>
+    <li style="margin: 10px 0;">Réorganiser l'ordre des éléments visuellement</li>
+  </ul>
+
+  <h2 style="color: #1e40af; margin-top: 30px;">Propriétés principales du conteneur</h2>
+
+  <div style="background-color: #f9fafb; padding: 20px; border-radius: 8px; margin: 20px 0;">
+    <h3 style="color: #374151; margin-top: 0;">display: flex</h3>
+    <p>Active le contexte Flexbox sur un conteneur :</p>
+    <pre style="background-color: #1f2937; color: #f3f4f6; padding: 15px; border-radius: 5px; overflow-x: auto;">
+.container {
+  display: flex;
+}</pre>
+
+    <h3 style="color: #374151; margin-top: 20px;">flex-direction</h3>
+    <p>Définit la direction principale des éléments :</p>
+    <pre style="background-color: #1f2937; color: #f3f4f6; padding: 15px; border-radius: 5px; overflow-x: auto;">
+flex-direction: row;        /* Par défaut, horizontalement */
+flex-direction: column;     /* Verticalement */
+flex-direction: row-reverse;    /* Horizontalement inversé */
+flex-direction: column-reverse; /* Verticalement inversé */</pre>
+
+    <h3 style="color: #374151; margin-top: 20px;">justify-content</h3>
+    <p>Aligne les éléments le long de l'axe principal :</p>
+    <pre style="background-color: #1f2937; color: #f3f4f6; padding: 15px; border-radius: 5px; overflow-x: auto;">
+justify-content: flex-start;    /* Au début */
+justify-content: center;        /* Au centre */
+justify-content: space-between; /* Espacement égal entre */
+justify-content: space-around;  /* Espacement autour */</pre>
+
+    <h3 style="color: #374151; margin-top: 20px;">align-items</h3>
+    <p>Aligne les éléments le long de l'axe transversal :</p>
+    <pre style="background-color: #1f2937; color: #f3f4f6; padding: 15px; border-radius: 5px; overflow-x: auto;">
+align-items: stretch;    /* Étire les éléments */
+align-items: center;     /* Centre verticalement */
+align-items: flex-start; /* En haut */
+align-items: flex-end;   /* En bas */</pre>
+  </div>
+
+  <h2 style="color: #1e40af; margin-top: 30px;">Exemple pratique</h2>
+
+  <div style="border: 2px solid #e5e7eb; padding: 20px; border-radius: 8px; margin: 20px 0;">
+    <h3 style="margin-top: 0;">Centrer un élément parfaitement</h3>
+    <pre style="background-color: #1f2937; color: #f3f4f6; padding: 15px; border-radius: 5px; overflow-x: auto;">
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.box {
+  width: 200px;
+  height: 200px;
+  background-color: #3b82f6;
+}</pre>
+    <p style="margin-bottom: 0;">Résultat : une boîte parfaitement centrée verticalement et horizontalement !</p>
+  </div>
+
+  <div style="background-color: #d1fae5; border-left: 4px solid #10b981; padding: 20px; margin: 30px 0;">
+    <h3 style="color: #065f46; margin-top: 0;">💡 Astuce</h3>
+    <p style="color: #064e3b; margin-bottom: 0;">
+      Utilisez les outils de développement de votre navigateur (F12) pour expérimenter
+      avec les propriétés Flexbox en temps réel. Chrome et Firefox ont d'excellents
+      visualisateurs Flexbox !
+    </p>
+  </div>
+
+  <h2 style="color: #1e40af; margin-top: 30px;">Exercice</h2>
+
+  <div style="background-color: #fef3c7; border-left: 4px solid #f59e0b; padding: 20px; margin: 20px 0;">
+    <p style="margin-top: 0;"><strong>Créez une barre de navigation responsive</strong></p>
+    <ol>
+      <li>Créez un conteneur flex pour la navigation</li>
+      <li>Ajoutez 4-5 liens de navigation</li>
+      <li>Utilisez justify-content: space-between</li>
+      <li>Centrez verticalement les éléments avec align-items</li>
+    </ol>
+  </div>
+
+  <h2 style="color: #1e40af; margin-top: 30px;">Conclusion</h2>
+
+  <p>
+    Flexbox est un outil puissant qui simplifie grandement la création de layouts modernes.
+    Avec un peu de pratique, vous serez capable de créer des designs complexes et responsives
+    en quelques lignes de CSS !
+  </p>
+
+  <p style="text-align: center; margin-top: 40px; padding: 20px; background-color: #eff6ff; border-radius: 8px;">
+    <strong style="color: #1e40af; font-size: 18px;">Félicitations ! Vous maîtrisez maintenant les bases de Flexbox 🎉</strong>
+  </p>
+</div>
