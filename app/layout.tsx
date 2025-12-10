@@ -27,7 +27,7 @@ export default function RootLayout({
             <div className="text-center">
               <p>&copy; 2025 MyLMS. Tous droits réservés.</p>
               <p className="text-gray-400 text-sm mt-2">
-                Plateforme de gestion d'apprentissage
+                Plateforme de gestion d&apos;apprentissage
               </p>
             </div>
           </div>

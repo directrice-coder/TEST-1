@@ -16,7 +16,7 @@ export default function Home() {
               Bienvenue sur MyLMS
             </h1>
             <p className="text-xl sm:text-2xl mb-8 text-blue-100">
-              Votre plateforme d'apprentissage pour cours HTML et JSX
+              Votre plateforme d&apos;apprentissage pour cours HTML et JSX
             </p>
             <div className="flex gap-4 justify-center">
               <Link
@@ -114,7 +114,7 @@ export default function Home() {
             Prêt à commencer votre apprentissage ?
           </h2>
           <p className="text-xl mb-8 text-indigo-100">
-            Explorez nos cours et développez vos compétences dès aujourd'hui
+            Explorez nos cours et développez vos compétences dès aujourd&apos;hui
           </p>
           <Link
             href="/courses"

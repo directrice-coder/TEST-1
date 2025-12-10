@@ -9,12 +9,12 @@ export default function AboutPage() {
 
       <div className="bg-white rounded-lg shadow-md p-8 mb-8">
         <h2 className="text-2xl font-bold text-gray-900 mb-4">
-          Qu'est-ce que MyLMS ?
+          Qu&apos;est-ce que MyLMS ?
         </h2>
         <p className="text-gray-700 mb-4 leading-relaxed">
-          MyLMS est une plateforme d'apprentissage moderne conçue pour héberger et diffuser vos cours
+          MyLMS est une plateforme d&apos;apprentissage moderne conçue pour héberger et diffuser vos cours
           au format HTML, JSX et Markdown. Simple, rapide et efficace, elle vous permet de créer
-          une expérience d'apprentissage sur mesure pour vos étudiants.
+          une expérience d&apos;apprentissage sur mesure pour vos étudiants.
         </p>
       </div>
 
@@ -69,7 +69,7 @@ export default function AboutPage() {
         <div className="prose prose-blue max-w-none">
           <ol className="space-y-4">
             <li>
-              <strong>Créez un fichier</strong> dans le dossier <code className="bg-gray-100 px-2 py-1 rounded text-sm">courses/</code> avec l'extension .html, .jsx ou .md
+              <strong>Créez un fichier</strong> dans le dossier <code className="bg-gray-100 px-2 py-1 rounded text-sm">courses/</code> avec l&apos;extension .html, .jsx ou .md
             </li>
             <li>
               <strong>Ajoutez les métadonnées</strong> au début du fichier (frontmatter) :

@@ -34,7 +34,7 @@ export default function CoursesPage() {
             Aucun cours disponible
           </h2>
           <p className="text-gray-600 mb-6">
-            Il n'y a pas encore de cours dans la plateforme. Ajoutez vos premiers cours dans le dossier <code className="bg-gray-100 px-2 py-1 rounded">courses/</code>
+            Il n&apos;y a pas encore de cours dans la plateforme. Ajoutez vos premiers cours dans le dossier <code className="bg-gray-100 px-2 py-1 rounded">courses/</code>
           </p>
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-6 text-left max-w-2xl mx-auto">
             <h3 className="font-semibold text-blue-900 mb-3">Comment ajouter un cours :</h3>

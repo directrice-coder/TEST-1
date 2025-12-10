@@ -92,7 +92,7 @@ export default async function CoursePage({ params }: CoursePageProps) {
               <code>{course.content}</code>
             </pre>
             <p className="mt-4 text-sm text-gray-600">
-              Ce cours contient du code JSX. Copiez le code ci-dessus pour l'utiliser dans votre projet React.
+              Ce cours contient du code JSX. Copiez le code ci-dessus pour l&apos;utiliser dans votre projet React.
             </p>
           </div>
         )}

@@ -27,6 +27,12 @@ export default function Navbar() {
               Cours
             </Link>
             <Link
+              href="/convention-collective"
+              className="px-3 py-2 rounded-md text-sm font-medium hover:bg-blue-700 transition-colors"
+            >
+              Convention 3239
+            </Link>
+            <Link
               href="/about"
               className="px-3 py-2 rounded-md text-sm font-medium hover:bg-blue-700 transition-colors"
             >
