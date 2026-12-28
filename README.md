@@ -1,6 +1,6 @@
 # MyLMS - Plateforme d'apprentissage
 
-Une plateforme LMS moderne construite avec Next.js 14, permettant d'héberger et de diffuser des cours aux formats HTML, JSX et Markdown.
+Une plateforme LMS moderne construite avec Next.js 15, permettant d'héberger et de diffuser des cours aux formats HTML, JSX et Markdown.
 
 ## 🚀 Fonctionnalités
 
@@ -9,8 +9,8 @@ Une plateforme LMS moderne construite avec Next.js 14, permettant d'héberger et
 - ✅ Navigation intuitive et rapide
 - ✅ Organisation par catégories
 - ✅ Métadonnées enrichies (niveau, durée, catégorie)
-- ✅ Rendu sécurisé du contenu HTML/JSX
-- ✅ Performance optimale avec Next.js 14
+- ✅ Cours HTML et JSX interactifs, exécutés dans un cadre isolé du reste du site
+- ✅ Performance optimale avec Next.js 15
 
 ## 📋 Prérequis
 
@@ -103,14 +103,23 @@ level: Avancé
 duration: 3h
 ---
 
-function MonComposant() {
-  return <div>Mon code React</div>;
+import { useState } from 'react';
+
+export default function MonCours() {
+  const [points, setPoints] = useState(0);
+  return <button onClick={() => setPoints(points + 1)}>Points : {points}</button>;
 }
 ```
 
+Un cours JSX doit exporter son composant principal avec `export default`. Les classes Tailwind sont disponibles. Pour utiliser une autre bibliothèque, installez-la d'abord avec `npm install`.
+
+#### Limites des cours HTML et JSX
+
+Les cours sont isolés du site : `localStorage`, `sessionStorage` et les cookies n'y sont pas disponibles.
+
 ### Étape 4 : Actualiser
 
-Rechargez la page et votre cours apparaîtra automatiquement dans la liste !
+Avec `npm run dev`, rechargez la page et votre cours apparaît dans la liste. Sur un site en ligne, il faut relancer `npm run build` (ou redéployer).
 
 ## 📂 Structure du projet
 
@@ -177,7 +186,7 @@ npm start
 
 ## 🛡️ Technologies utilisées
 
-- **Next.js 14** - Framework React avec App Router
+- **Next.js 15** - Framework React avec App Router
 - **TypeScript** - Typage statique
 - **Tailwind CSS** - Styles utilitaires
 - **React Markdown** - Rendu Markdown

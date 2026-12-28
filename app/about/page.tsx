@@ -56,7 +56,7 @@ export default function AboutPage() {
             </svg>
             <div>
               <strong className="text-gray-900">Performance optimale :</strong>
-              <span className="text-gray-700"> Construit avec Next.js 14 pour une vitesse maximale</span>
+              <span className="text-gray-700"> Construit avec Next.js 15 pour une vitesse maximale</span>
             </div>
           </li>
         </ul>

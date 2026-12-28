@@ -1,4 +1,5 @@
 import { getCourseById, getAllCourses } from '@/lib/courses';
+import { COURSE_SANDBOX } from '@/lib/sandbox';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import ReactMarkdown from 'react-markdown';
@@ -69,34 +70,33 @@ export default async function CoursePage({ params }: CoursePageProps) {
       </div>
 
       {/* Course Content */}
-      <div className="bg-white rounded-lg shadow-md p-8">
-        {course.type === 'markdown' && (
+      {course.type === 'markdown' ? (
+        <div className="bg-white rounded-lg shadow-md p-8">
           <div className="prose prose-lg max-w-none">
             <ReactMarkdown>{course.content}</ReactMarkdown>
           </div>
-        )}
-
-        {course.type === 'html' && (
-          <div className="prose prose-lg max-w-none">
-            <div dangerouslySetInnerHTML={{ __html: course.content }} />
+        </div>
+      ) : (
+        <div className="bg-white rounded-lg shadow-md overflow-hidden">
+          <div className="flex justify-end px-4 py-2 border-b border-gray-200">
+            <a
+              href={`/courses/${course.id}/content`}
+              target="_blank"
+              rel="noopener"
+              className="text-sm font-semibold text-blue-600 hover:text-blue-800"
+            >
+              Ouvrir en plein écran
+            </a>
           </div>
-        )}
-
-        {course.type === 'jsx' && (
-          <div className="bg-gray-50 border border-gray-200 rounded-lg p-6">
-            <div className="flex items-center justify-between mb-4">
-              <h3 className="text-lg font-semibold text-gray-900">Code JSX</h3>
-              <span className="text-sm text-gray-500">Composant React</span>
-            </div>
-            <pre className="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto">
-              <code>{course.content}</code>
-            </pre>
-            <p className="mt-4 text-sm text-gray-600">
-              Ce cours contient du code JSX. Copiez le code ci-dessus pour l'utiliser dans votre projet React.
-            </p>
-          </div>
-        )}
-      </div>
+          <iframe
+            src={`/courses/${course.id}/content`}
+            title={course.title}
+            sandbox={COURSE_SANDBOX}
+            allow="fullscreen"
+            className="block w-full h-[85vh]"
+          />
+        </div>
+      )}
 
       {/* Navigation */}
       <div className="mt-8">

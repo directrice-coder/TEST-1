@@ -6,6 +6,8 @@ level: Intermédiaire
 duration: 3 heures
 ---
 
+import { useState, useEffect } from 'react';
+
 // Exemple 1 : Composant fonctionnel simple
 function Welcome({ name }) {
   return (
@@ -17,21 +19,19 @@ function Welcome({ name }) {
 }
 
 // Exemple 2 : Composant avec état (useState)
-import { useState } from 'react';
-
 function Counter() {
   const [count, setCount] = useState(0);
 
   return (
     <div className="counter">
       <p>Vous avez cliqué {count} fois</p>
-      <button onClick={() => setCount(count + 1)}>
+      <button className="mr-2 mt-2 px-3 py-1 rounded bg-gray-200 hover:bg-gray-300" onClick={() => setCount(count + 1)}>
         Incrémenter
       </button>
-      <button onClick={() => setCount(count - 1)}>
+      <button className="mr-2 mt-2 px-3 py-1 rounded bg-gray-200 hover:bg-gray-300" onClick={() => setCount(count - 1)}>
         Décrémenter
       </button>
-      <button onClick={() => setCount(0)}>
+      <button className="mr-2 mt-2 px-3 py-1 rounded bg-gray-200 hover:bg-gray-300" onClick={() => setCount(0)}>
         Réinitialiser
       </button>
     </div>
@@ -39,8 +39,6 @@ function Counter() {
 }
 
 // Exemple 3 : Composant avec effet (useEffect)
-import { useState, useEffect } from 'react';
-
 function Timer() {
   const [seconds, setSeconds] = useState(0);
 
@@ -160,7 +158,7 @@ function ContactForm() {
         />
       </div>
 
-      <button type="submit">Envoyer</button>
+      <button type="submit" className="px-4 py-2 rounded bg-blue-600 text-white">Envoyer</button>
     </form>
   );
 }
@@ -191,23 +189,33 @@ function Button({ children, variant = 'primary', onClick, disabled = false }) {
   );
 }
 
-// Utilisation du composant Button
+function Exemple({ titre, children }) {
+  return (
+    <section className="rounded-lg border border-gray-200 p-6 space-y-3 [&_h2]:font-semibold [&_input]:border [&_input]:rounded [&_input]:w-full [&_input]:p-2 [&_textarea]:border [&_textarea]:rounded [&_textarea]:w-full [&_textarea]:p-2">
+      <h3 className="text-sm font-semibold text-blue-700">{titre}</h3>
+      {children}
+    </section>
+  );
+}
+
+// Assemblage de tous les composants
 function App() {
   return (
-    <div className="app">
-      <h1>Mes Composants React</h1>
+    <div className="max-w-3xl mx-auto space-y-6">
+      <h1 className="text-3xl font-bold">Mes composants React</h1>
 
-      <Button variant="primary" onClick={() => alert('Primaire !')}>
-        Bouton Primaire
-      </Button>
-
-      <Button variant="danger" onClick={() => alert('Danger !')}>
-        Bouton Danger
-      </Button>
-
-      <Button variant="success" disabled>
-        Bouton Désactivé
-      </Button>
+      <Exemple titre="1. Composant simple"><Welcome name="Alex" /></Exemple>
+      <Exemple titre="2. État avec useState"><Counter /></Exemple>
+      <Exemple titre="3. Effet avec useEffect"><Timer /></Exemple>
+      <Exemple titre="4. Liste avec map()"><TodoList /></Exemple>
+      <Exemple titre="5. Formulaire contrôlé"><ContactForm /></Exemple>
+      <Exemple titre="6. Composant réutilisable">
+        <div className="flex flex-wrap gap-3">
+          <Button variant="primary" onClick={() => alert('Primaire !')}>Bouton Primaire</Button>
+          <Button variant="danger" onClick={() => alert('Danger !')}>Bouton Danger</Button>
+          <Button variant="success" disabled>Bouton Désactivé</Button>
+        </div>
+      </Exemple>
     </div>
   );
 }
